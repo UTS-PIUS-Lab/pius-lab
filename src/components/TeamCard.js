@@ -1,6 +1,7 @@
 const BG = {
   'Lab Director':       'bg-electric-cyan/10 border-electric-cyan/25',
   'Industry Fellow':    'bg-electric-blue/10 border-electric-blue/25',
+  'Lab Committee':      'bg-sky-300/15 border-sky-300/30',
   'Postdoc':            'bg-blue-500/10 border-blue-400/25',
   'PhD Student':        'bg-purple-500/10 border-purple-400/25',
   'Masters Student':    'bg-green-500/10 border-green-400/25',
@@ -9,6 +10,7 @@ const BG = {
 const TEXT = {
   'Lab Director':       'text-electric-cyan',
   'Industry Fellow':    'text-electric-blue',
+  'Lab Committee':      'text-sky-700 dark:text-sky-300',
   'Postdoc':            'text-blue-700 dark:text-blue-300',
   'PhD Student':        'text-purple-700 dark:text-purple-300',
   'Masters Student':    'text-green-700 dark:text-green-300',
@@ -17,6 +19,7 @@ const TEXT = {
 const INITIALS_BG = {
   'Lab Director':       'bg-electric-cyan text-ink',
   'Industry Fellow':    'bg-electric-blue text-ink',
+  'Lab Committee':      'bg-sky-300 text-ink',
   'Postdoc':            'bg-blue-500 text-white',
   'PhD Student':        'bg-purple-500 text-white',
   'Masters Student':    'bg-green-500 text-white',
