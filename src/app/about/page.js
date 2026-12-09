@@ -46,6 +46,11 @@ export default function About() {
               <div className="space-y-4 text-muted leading-relaxed text-base">
                 <p>PIUS Lab is a UTS research laboratory dedicated to advancing the science and engineering of intelligent uncrewed systems. We develop autonomous platforms — aerial, ground, and multi-vehicle — capable of operating safely in complex, dynamic environments.</p>
                 <p>Our work spans fundamental algorithm development to full-system deployment, with a strong commitment to translating research into real-world impact. We partner with government, defence, industry, and emergency services on problems that matter.</p>
+                <p>In addition to PIUS systems, we also work on:</p>
+                <ul className="list-disc pl-5 space-y-1">
+                  <li>Non-biological, brain-inspired approaches to human-like intelligence.</li>
+                  <li>The design and building of advanced AI systems in general.</li>
+                </ul>
                 <p>Based at {site.university} Faculty of Engineering & IT, we bring together researchers, engineers, and students united by a passion for intelligent autonomous systems.</p>
               </div>
               <PlasmaButton href="/research" className="mt-8">

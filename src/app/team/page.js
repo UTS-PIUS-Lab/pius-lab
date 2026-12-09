@@ -47,7 +47,7 @@ export default function Team() {
             className="w-full flex items-center justify-between glass rounded-xl px-6 py-5 hover:border-electric-cyan/30 transition-colors group">
             <div className="flex items-center gap-4">
               <span className="uppercase text-xs tracking-widest font-semibold text-electric-cyan">
-                Lab Alumni
+                Lab Associates
               </span>
               <span className="text-sm text-faint font-medium">{alumni.length} members</span>
             </div>
@@ -57,7 +57,7 @@ export default function Team() {
           {alumniOpen && (
             <div className="mt-6">
               <p className="text-muted text-sm leading-relaxed mb-6 max-w-xl">
-                PIUS Lab graduates who have gone on to careers in academia, industry, and government.
+                PIUS Lab associates who have gone on to careers in academia, industry, and government.
               </p>
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 {alumni.map(a => (

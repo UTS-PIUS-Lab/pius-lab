@@ -40,7 +40,7 @@ export default function TeamCard({ member }) {
       <div className="p-5">
         <h3 className="font-bold text-fg text-base mb-0.5">{member.name}</h3>
         <p className={`text-xs font-semibold uppercase tracking-wide mb-3 ${txt}`}>{member.role}</p>
-        <p className="text-sm text-body leading-relaxed mb-4">{member.bio}</p>
+        <p className="text-sm text-body leading-relaxed mb-4 whitespace-pre-line">{member.bio}</p>
         <div className="flex flex-wrap gap-2">
           {member.email    && <a href={`mailto:${member.email}`}       className="text-xs px-3 py-1 rounded-full border border-tint/10 text-muted hover:border-electric-cyan/40 hover:text-electric-cyan transition-colors">Email</a>}
           {member.scholar  && <a href={member.scholar}  target="_blank" rel="noopener" className="text-xs px-3 py-1 rounded-full border border-tint/10 text-muted hover:border-electric-cyan/40 hover:text-electric-cyan transition-colors">Scholar</a>}

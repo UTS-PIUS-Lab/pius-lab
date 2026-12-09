@@ -8,7 +8,7 @@ const infoItems = [
   { icon:"✉️", label:"Email",                value:"Nabin.Sharma@uts.edu.au" },
   { icon:"📞", label:"Phone",                value:"+61 2 9514 0000" },
   { icon:"🎓", label:"Prospective Students", value:"We accept PhD, Masters, and Honours students. Email us with your CV and research interests." },
-  { icon:"🤝", label:"Industry & Government",value:"Interested in a research partnership? We would love to hear from you." },
+  { icon:"🤝", label:"Collaboration",        value:"We are open to proposals for collaboration with partner organisations, both academic and industrial, with whom there is synergy in research interests." },
 ];
 
 const inputClasses = "w-full bg-tint/[0.03] border border-tint/10 rounded-lg px-4 py-2.5 text-sm text-fg placeholder:text-slate-500 focus:outline-none focus:border-electric-cyan/50 focus:shadow-glow transition-all";
