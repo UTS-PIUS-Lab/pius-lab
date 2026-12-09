@@ -9,7 +9,7 @@ import { ChevronDown } from "lucide-react";
 export default function Team() {
   const [cat, setCat]           = useState("All");
   const [alumniOpen, setAlumniOpen] = useState(false);
-  const visible = cat === "All" ? currentTeam : currentTeam.filter(m => m.category === cat);
+  const visible = cat === "All" ? currentTeam : currentTeam.filter(m => m.category === cat || (cat === "Lab Committee" && m.committee));
 
   return (
     <>

@@ -1,8 +1,11 @@
 // ── TEAM ────────────────────────────────────────
-// category: 'Lab Director' | 'Postdoc' | 'Research Associate' | 'PhD Student' | 'Masters Student'
+// category: 'Lab Director' | 'Industry Fellow' | 'Lab Committee' | 'Postdoc' | 'Research Associate' | 'PhD Student' | 'Masters Student'
+// committee:true also lists a member under the 'Lab Committee' filter
 export const currentTeam = [
-  { initials:'NS', name:'A/Prof. Nabin Sharma',  role:'Lab Director & Associate Professor', category:'Lab Director',       bio:'Leads PIUS Lab with expertise in Computer Vision, AI, and autonomous drone systems. Co-Founder of UTS Intelligent Drone Lab with 19+ years experience.', email:'nabin.sharma@uts.edu.au', scholar:'https://scholar.google.com/citations?user=qBY-a8gAAAAJ' },
+  { initials:'NS', name:'A/Prof. Nabin Sharma',  role:'Lab Director & Associate Professor', category:'Lab Director', committee:true, bio:'Leads PIUS Lab with expertise in Computer Vision, AI, and autonomous drone systems. Co-Founder of UTS Intelligent Drone Lab with 19+ years experience.', email:'nabin.sharma@uts.edu.au', scholar:'https://scholar.google.com/citations?user=qBY-a8gAAAAJ' },
   { initials:'TR', name:'Dr. Tirthankar Raychaudhuri', role:'Industry Fellow',             category:'Industry Fellow',            bio:'1. Brain-inspired human-like intelligence (non-biological)\n2. AI-driven transformation and governance including frameworks and methodologies\n3. Ethical and Security Aspects of AI', email:'Tirthankar.Raychaudhuri@uts.edu.au' },
+  { initials:'DB', name:'Debrit Bhattacharya',         role:'Lab Committee Member',               category:'Lab Committee',      bio:'Master of Artificial Intelligence (2025), Casual Academic at UTS. Edits the PIUS Lab website and assesses Risk Management forms.', email:'debrit.bhattacharyya@uts.edu.au' },
+  { initials:'HB', name:'Hugh Byun',                   role:'Technical Services Coordinator',     category:'Lab Committee',      bio:'', email:'Hongkyoon.Byun@uts.edu.au' },
   { initials:'GS', name:'Ms Geetha Sundarajan',         role:'PhD Candidate',                      category:'PhD Student',        bio:"25+ Years in Industry, currently a PhD Candidate at UTS, working on 'Brain-inspired human-like robotic control'", email:'geetha.sundarrajan@student.uts.edu.au' },
   { initials:'AA', name:'Abdulrahaman Alharabi',          role:'PhD Completed',                      category:'PhD Student',        bio:'Sentiment Analysis ffrom Arabic Social Media text', email:'' },
   ];
